@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #15803d;
+    border-radius: 10px;
+}
+
+/* Sidebar transition */
+.sidebar {
+    transition: all 0.3s ease;
+}
+
+/* Active nav link */
+.nav-active {
+    background-color: #14532d;
+    color: #ffffff;
+    border-radius: 0.5rem;
+}
+
+/* Table row hover */
+tr:hover td {
+    background-color: #f0fdf4;
+}
+
+/* Badge styles */
+.badge-admin  { background-color: #dcfce7; color: #15803d; }
+.badge-staff  { background-color: #dbeafe; color: #1d4ed8; }
+.badge-synced { background-color: #dcfce7; color: #15803d; }
+.badge-pending{ background-color: #fef9c3; color: #a16207; }
+.badge-failed { background-color: #fee2e2; color: #dc2626; }
